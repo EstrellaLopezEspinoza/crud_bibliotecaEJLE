@@ -125,6 +125,12 @@ USE_TZ = True
 # https://docs.djangoproject.com/en/6.1/howto/static-files/
 
 STATIC_URL = 'static/'
+if not DEBUG:
+    STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles')
+    STATICFILES_STORAGE = 'white.storage.compressedManifestStaticFilesStorage'
+    STATICFILES_DIR =[
+        os.path.join(BASE_DIR, 'clientes', 'static')
+    ]
 
 
 # Email
