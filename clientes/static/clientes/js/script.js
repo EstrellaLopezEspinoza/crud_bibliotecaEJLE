@@ -22,6 +22,7 @@ function cambiarImagen(){
         rgba(67,183,184,0.6)), url(${imagenes[indiceImagen]})`;
     indiceImagen = (indiceImagen + 1) % imagenes.length; 
 }
+cambiarImagen();
 setInterval(cambiarImagen, intervalo);
 
 // muestra el menu en pantallas pequeñas
