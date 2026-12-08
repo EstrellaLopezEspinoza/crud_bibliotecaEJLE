@@ -6,7 +6,7 @@
     <title>Biblioteca: Hasta que encuentres la respuesta, nunca dejes de moverte</title>
     {% load static%}
     <!-- Estilos CSS -->
-    <link rel="stylesheet" href="% static 'clientes/estilos.css'%">
+    <link rel="stylesheet" href="% static 'clientes/estilos.css' %">
     <link rel="stylesheet" href="% static 'clientes/boxicons.min.css'%">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
@@ -47,23 +47,23 @@
     <!-- COLUMNAS DE CATEGORÍAS -->
     <section class="columnas" id="libros">
         <div class="col-content">
-            <div data-aos="zoom-in-up" class="row">
+            <div data-aos="zoom-out-right" class="row">
                 <div class="row-img">
-                    <img src="img/biblioteca.jpg" alt="Biblioteca">
+                    <img src="{% static 'clientes/img/biblioteca.jpg' %}" alt="Biblioteca">
                 </div>
                 <h4>Autores más buscados</h4>
             </div>
 
-            <div data-aos="zoom-in-left" class="row">
+            <div data-aos="zoom-out-down" class="row">
                 <div class="row-img">
-                    <img src="img/autoryaño.jpg" alt="Autor y Año">
+                    <img src="{% static 'clientes/img/autoryaño.jpg' %}" alt="Autor y Año">
                 </div>
                 <h4>Años más buscados</h4>
             </div>
 
             <div data-aos="flip-up" class="row">
                 <div class="row-img">
-                    <img src="img/Editorial.jpg" alt="Editorial">
+                    <img src="{% static 'clientes/img/Editorial.jpg'%}" alt="Editorial">
                 </div>
                 <h4>Editorial</h4>
             </div>
@@ -73,7 +73,7 @@
     <!-- AVISO / REGISTRO -->
     <section class="aviso" id="registro">
         <div data-aos="flip-left" class="aviso-img">
-            <img src="img/librosmontaña.jpg" alt="Montaña de Libros">
+            <img src="{% static 'clientes/img/librosmontaña.jpg' %}" alt="Montaña de Libros">
         </div>
         <div class="aviso-text">
             <h5>Encuentra tus mejores libros</h5>
@@ -123,7 +123,7 @@
                 <!-- Slide 1 -->
                 <div class="swiper-slide">
                     <article class="categoria-libros">
-                        <img class="img-tarjeta" src="img/loslibros.jpg" alt="Libros">
+                        <img class="img-tarjeta" src="{% static 'clientes/img/loslibros.jpg' %}" alt="Libros">
                         <div class="info-tarjeta">
                             <h3>Libros</h3>
                             <p>Encuentra tus libros favoritos</p>
@@ -135,7 +135,7 @@
                 <!-- Slide 2 -->
                 <div class="swiper-slide">
                     <article class="categoria-libros">
-                        <img class="img-tarjeta" src="img/librootoño.jpg" alt="Otoño">
+                        <img class="img-tarjeta" src="{% static'clientes/img/librootoño.jpg' %}" alt="Otoño">
                         <div class="info-tarjeta">
                             <h3>Otoño</h3>
                             <p>Mejor leer en otoño</p>
@@ -147,7 +147,7 @@
                 <!-- Slide 3 -->
                 <div class="swiper-slide">
                     <article class="categoria-libros">
-                        <img class="img-tarjeta" src="img/bibliotecavintage.jpg" alt="Vintage">
+                        <img class="img-tarjeta" src="{% static 'clientes/img/bibliotecavintage.jpg' %}" alt="Vintage">
                         <div class="info-tarjeta">
                             <h3>Vintage</h3>
                             <p>Los libros viejos son los más históricos</p>
@@ -168,7 +168,7 @@
     <!-- SCRIPTS -->
     <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
     <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
-    <script src="{static 'js/script.js'%}"></script>
+    <script src="{static 'clientes/js/script.js'%}"></script>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>
         AOS.init();
