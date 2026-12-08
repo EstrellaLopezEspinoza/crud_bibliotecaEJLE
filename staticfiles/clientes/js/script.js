@@ -5,10 +5,10 @@ window.addEventListener('scroll', function(){
 });
 
 const imagenes = [
-    'img/circularbiblio.jpg',
-    'img/metalbiblio.jpg',
-    'img/arcobiblio.jpg',
-    'img/librosbiblio.jpg'
+    STATIC_URL + 'img/circularbiblio.jpg',
+    STATIC_URL + 'img/metalbiblio.jpg',
+    STATIC_URL + 'img/arcobiblio.jpg',
+    STATIC_URL + 'img/librosbiblio.jpg'
 ]
 
 const heroSection = document.querySelector('.hero');
@@ -22,6 +22,7 @@ function cambiarImagen(){
         rgba(67,183,184,0.6)), url(${imagenes[indiceImagen]})`;
     indiceImagen = (indiceImagen + 1) % imagenes.length; 
 }
+cambiarImagen();
 setInterval(cambiarImagen, intervalo);
 
 // muestra el menu en pantallas pequeñas
