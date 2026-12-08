@@ -5,10 +5,10 @@ window.addEventListener('scroll', function(){
 });
 
 const imagenes = [
-    'img/circularbiblio.jpg',
-    'img/metalbiblio.jpg',
-    'img/arcobiblio.jpg',
-    'img/librosbiblio.jpg'
+    STATIC_URL + 'img/circularbiblio.jpg',
+    STATIC_URL + 'img/metalbiblio.jpg',
+    STATIC_URL + 'img/arcobiblio.jpg',
+    STATIC_URL + 'img/librosbiblio.jpg'
 ]
 
 const heroSection = document.querySelector('.hero');
