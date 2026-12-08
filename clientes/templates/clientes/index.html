@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca: Hasta que encuentres la respuesta, nunca dejes de moverte</title>
+    
+    <!-- Estilos CSS -->
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="boxicons.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+</head>
+<body>
+
+    <!-- ENCABEZADO -->
+    <header>
+        <a href="#" class="logo">Bibliothèque de l'âme</a>
+        <div class="menu">
+            <a href="#home">Inicio</a>
+            <a href="#registro">Registro</a>
+            <a href="#libros">Libros</a>
+            <a href="#contacto" class="contacto">Contacto</a>
+            <div id="meni-icon"></div>
+        </div>
+        <div class="menu2">
+            <a href="#"><i class='bx bxl-instagram-alt'></i></a>
+            <a href="#"><i class='bx bxl-facebook-square'></i></a>
+            <div class="bx bx-menu" id="menu-icon"></div>
+        </div>
+        </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-text">
+            <h5 id="typed">Encuentra</h5>
+            <h1>Tu próxima historia</h1>
+            <p>
+                Los libros contienen el conocimiento y las emociones de personas que vivieron 
+                antes que nosotros, son registros de la historia humana.<br>
+                Guardan nuestras victorias, pero también nuestros fracasos más dolorosos para que no los repitamos.
+            </p>
+            <a href="#" class="btn">Crea tu cuenta</a>
+        </div>
+    </section>
+
+    <!-- COLUMNAS DE CATEGORÍAS -->
+    <section class="columnas" id="libros">
+        <div class="col-content">
+            <div data-aos="zoom-in-up" class="row">
+                <div class="row-img">
+                    <img src="img/biblioteca.jpg" alt="Biblioteca">
+                </div>
+                <h4>Autores más buscados</h4>
+            </div>
+
+            <div data-aos="zoom-in-left" class="row">
+                <div class="row-img">
+                    <img src="img/autoryaño.jpg" alt="Autor y Año">
+                </div>
+                <h4>Años más buscados</h4>
+            </div>
+
+            <div data-aos="flip-up" class="row">
+                <div class="row-img">
+                    <img src="img/Editorial.jpg" alt="Editorial">
+                </div>
+                <h4>Editorial</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- AVISO / REGISTRO -->
+    <section class="aviso" id="registro">
+        <div data-aos="flip-left" class="aviso-img">
+            <img src="img/librosmontaña.jpg" alt="Montaña de Libros">
+        </div>
+        <div class="aviso-text">
+            <h5>Encuentra tus mejores libros</h5>
+            <h2>Busca una nueva historia</h2>
+            <p>Crea y revive recuerdos</p>
+            <a href="#" class="btn">Busca una nueva historia</a>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE CONTACTO -->
+    <section class="contacto-section" id="contacto">
+        <div class="contacto-info">
+            <h5>Contacto</h5>
+            <h2>¿Hablamos?</h2>
+            <p>¿Tienes dudas o sugerencias sobre nuestra biblioteca? Llena el formulario y te responderemos pronto.</p>
+            <div class="contacto-datos">
+                <p><i class='bx bx-envelope'></i> contacto@bibliotheque.com</p>
+                <p><i class='bx bx-map'></i> Veracruz, México</p>
+            </div>
+        </div>
+
+        <form id="formContacto" class="form-contacto" novalidate>
+            <div class="form-grupo">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo">
+                <span class="error-msg" id="error-nombre"></span>
+            </div>
+            <div class="form-grupo">
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" name="correo" placeholder="tucorreo@ejemplo.com">
+                <span class="error-msg" id="error-correo"></span>
+            </div>
+            <div class="form-grupo">
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..."></textarea>
+                <span class="error-msg" id="error-mensaje"></span>
+            </div>
+            <button type="submit" class="btn btn-enviar">Enviar</button>
+            <p id="form-status"></p>
+        </form>
+    </section>
+
+    <!-- SECCIÓN DE CARRUSEL (SWIPER) -->
+    <section class="categorias">
+        <div class="swiper">
+            <div class="swiper-wrapper">
+                <!-- Slide 1 -->
+                <div class="swiper-slide">
+                    <article class="categoria-libros">
+                        <img class="img-tarjeta" src="img/loslibros.jpg" alt="Libros">
+                        <div class="info-tarjeta">
+                            <h3>Libros</h3>
+                            <p>Encuentra tus libros favoritos</p>
+                            <a href="#" class="btn-tarjeta">Encuéntralos</a>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="swiper-slide">
+                    <article class="categoria-libros">
+                        <img class="img-tarjeta" src="img/librootoño.jpg" alt="Otoño">
+                        <div class="info-tarjeta">
+                            <h3>Otoño</h3>
+                            <p>Mejor leer en otoño</p>
+                            <a href="#" class="btn-tarjeta">Descúbrelos</a>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="swiper-slide">
+                    <article class="categoria-libros">
+                        <img class="img-tarjeta" src="img/bibliotecavintage.jpg" alt="Vintage">
+                        <div class="info-tarjeta">
+                            <h3>Vintage</h3>
+                            <p>Los libros viejos son los más históricos</p>
+                            <a href="#" class="btn-tarjeta">Encuéntralos</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <!-- Controles de Swiper -->
+            <div class="swiper-pagination"></div>
+            <div class="swiper-scrollbar"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+        </div>
+    </section>
+
+    <!-- SCRIPTS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+    <script src="js/script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+</html>
